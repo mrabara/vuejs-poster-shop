@@ -4,7 +4,8 @@
   "description": "Ultimate Vue.js Developers Course - Vue.js Poster Shop",
   "main": "index.js",
   "scripts": {
-    "start": "nodemon ./index.js --ignore node_modules/ -e js,html,css"
+    "start": "nodemon ./index.js --ignore node_modules/ -e js,html,css",
+    "test": "jest"
   },
   "author": "Anthony Gore <anthony@vuejsdevelopers.com>",
   "repository": {
@@ -33,7 +34,11 @@
     "vue-resource": "~1.0.3"
   },
   "devDependencies": {
+    "fkill-cli": "^8.0.0",
+    "jest": "^29.7.0",
+    "nock": "^14.0.10",
     "nodemon": "~1.11.0",
-    "reload": "~2.4.0"
+    "reload": "~2.4.0",
+    "supertest": "^7.1.4"
   }
 }

@@ -27,6 +27,7 @@ app.get('/search/:query', function(req, res) {
     })
     .catch(function (error) {
       console.log(error);
+      res.sendStatus(500);
     })
   ;
 });
@@ -41,3 +42,5 @@ if (process.env.NODE_ENV !== 'production') {
 server.listen(process.env.PORT, function () {
   console.log('Listening on port '.concat(process.env.PORT))
 });
+
+module.exports = app;
